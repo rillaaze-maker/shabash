@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200" role="img" aria-label="لحظه‌ای از جشن">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#c96a92"/>
+      <stop offset="100%" stop-color="#6b2340"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.541" cy="0.389" r="0.75">
+      <stop offset="0%" stop-color="#ffd7e6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffd7e6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="31.5"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <linearGradient id="vig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.18"/>
+      <stop offset="45%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <g filter="url(#blur)"><circle cx="389.1" cy="148.1" r="179.4" fill="#ffd7e6" opacity="0.223"/><circle cx="566.3" cy="795.7" r="75.3" fill="#fff2f7" opacity="0.451"/><circle cx="759.7" cy="799.3" r="49.7" fill="#ff9ec4" opacity="0.427"/><circle cx="446.2" cy="92.0" r="160.8" fill="#fff2f7" opacity="0.154"/><circle cx="104.7" cy="114.5" r="141.7" fill="#ffd7e6" opacity="0.214"/><circle cx="210.9" cy="1082.6" r="218.7" fill="#ff9ec4" opacity="0.358"/><circle cx="881.8" cy="200.1" r="159.0" fill="#ff9ec4" opacity="0.420"/><circle cx="171.0" cy="1058.8" r="109.0" fill="#ffd7e6" opacity="0.258"/><circle cx="368.1" cy="373.5" r="134.6" fill="#ffd7e6" opacity="0.386"/><circle cx="518.9" cy="500.7" r="183.5" fill="#fff2f7" opacity="0.212"/><circle cx="34.4" cy="687.6" r="140.3" fill="#ffd7e6" opacity="0.283"/><circle cx="242.3" cy="884.7" r="231.7" fill="#ffd7e6" opacity="0.317"/><circle cx="137.7" cy="1086.1" r="191.9" fill="#ff9ec4" opacity="0.260"/><circle cx="669.2" cy="1037.7" r="136.9" fill="#ff9ec4" opacity="0.267"/><circle cx="342.7" cy="992.4" r="223.4" fill="#fff2f7" opacity="0.133"/><circle cx="812.8" cy="374.5" r="55.6" fill="#fff2f7" opacity="0.225"/><circle cx="405.8" cy="-0.3" r="139.7" fill="#ff9ec4" opacity="0.394"/><circle cx="56.7" cy="1187.2" r="80.4" fill="#ffd7e6" opacity="0.444"/><circle cx="861.5" cy="1191.5" r="138.1" fill="#ff9ec4" opacity="0.187"/><circle cx="35.5" cy="1192.2" r="106.4" fill="#ffd7e6" opacity="0.212"/><circle cx="453.4" cy="177.2" r="50.4" fill="#ffd7e6" opacity="0.272"/><circle cx="567.0" cy="996.1" r="46.2" fill="#ff9ec4" opacity="0.223"/><circle cx="594.2" cy="377.3" r="56.0" fill="#fff2f7" opacity="0.621"/><circle cx="558.7" cy="482.1" r="45.5" fill="#fff2f7" opacity="0.544"/><circle cx="457.2" cy="554.6" r="52.0" fill="#fff2f7" opacity="0.513"/><circle cx="355.3" cy="397.2" r="66.1" fill="#fff2f7" opacity="0.467"/><circle cx="448.5" cy="569.8" r="67.3" fill="#fff2f7" opacity="0.620"/><circle cx="493.8" cy="555.6" r="37.8" fill="#fff2f7" opacity="0.410"/></g>
+  <rect width="900" height="1200" fill="url(#glow)"/>
+  <rect width="900" height="1200" fill="url(#vig)"/>
+  <rect width="900" height="1200" filter="url(#grain)" opacity="0.07"/>
+</svg>

@@ -1,0 +1,57 @@
+/*
+ * Dana webfonts.
+ *
+ * This lives in public/ rather than in globals.css on purpose: Next does not
+ * rewrite url() inside compiled CSS for a base path, so "/fonts/..." would 404
+ * whenever the site sits in a subfolder. The paths below are relative to THIS
+ * file, which the page links with the base path already applied — so they
+ * resolve correctly at a domain root and in any subfolder.
+ */
+
+@font-face {
+  font-family: "Dana";
+  src: url("dana/Dana-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dana";
+  src: url("dana/Dana-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dana";
+  src: url("dana/Dana-DemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dana";
+  src: url("dana/Dana-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dana";
+  src: url("dana/Dana-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dana";
+  src: url("dana/Dana-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
